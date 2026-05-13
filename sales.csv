@@ -1,0 +1,126 @@
+Product,Cost,Selling,Stock,Sold,Remaining
+poori class 8 cert book,62.0,189.0,100,10,90
+class 12 cert maths book ,78.0,199.0,10,5,5
+poori class 8 cert book,62.0,189.0,100,10,90
+class 12 cert math book,75.0,220.0,10,5,5
+science practical copy,45.0,95.0,50,12,38
+computer fundamentals book,120.0,280.0,25,7,18
+python programming notes,90.0,250.0,30,15,15
+data structures handbook,150.0,350.0,18,9,9
+operating system guide,130.0,320.0,16,5,11
+database management book,140.0,360.0,15,4,11
+artificial intelligence notes,170.0,450.0,12,3,9
+machine learning basics,200.0,520.0,10,2,8
+digital electronics copy,65.0,160.0,35,10,25
+nicest class 5 mathematics book,57.0,189.0,90,10,80
+poori class 8 cert book,62.0,189.0,100,10,90
+class 12 cert math book,75.0,220.0,10,5,5
+science practical copy,45.0,95.0,50,12,38
+computer fundamentals book,120.0,280.0,25,7,18
+python programming notes,90.0,250.0,30,15,15
+data structures handbook,150.0,350.0,18,9,9
+operating system guide,130.0,320.0,16,5,11
+database management book,140.0,360.0,15,4,11
+artificial intelligence notes,170.0,450.0,12,3,9
+machine learning basics,200.0,520.0,10,2,8
+digital electronics copy,65.0,160.0,35,10,25
+software engineering guide,125.0,310.0,14,6,8
+java programming book,95.0,240.0,45,14,31
+c programming notes,70.0,180.0,50,20,30
+c++ complete guide,85.0,210.0,40,12,28
+html css handbook,60.0,150.0,55,18,37
+javascript tutorial,100.0,270.0,30,10,20
+react js notes,130.0,340.0,25,7,18
+node js development,145.0,380.0,20,5,15
+flutter app development,160.0,420.0,18,6,12
+android studio guide,175.0,460.0,15,4,11
+cyber security basics,180.0,470.0,12,3,9
+ethical hacking notes,210.0,550.0,10,2,8
+cloud computing guide,190.0,500.0,14,5,9
+aws certification notes,220.0,600.0,8,2,6
+linux administration,115.0,300.0,22,8,14
+unix programming book,105.0,280.0,24,7,17
+microprocessor notes,95.0,250.0,28,10,18
+computer graphics guide,125.0,330.0,20,6,14
+software testing manual,110.0,290.0,18,5,13
+ui ux design basics,140.0,360.0,16,4,12
+digital marketing guide,150.0,390.0,15,5,10
+seo optimization notes,120.0,310.0,18,7,11
+business communication book,80.0,210.0,30,9,21
+financial accounting guide,95.0,240.0,25,8,17
+statistics for beginners,90.0,230.0,26,9,17
+probability handbook,100.0,260.0,20,6,14
+calculus notes,110.0,280.0,22,7,15
+linear algebra guide,115.0,300.0,18,5,13
+physics practical book,75.0,180.0,40,12,28
+chemistry practical manual,78.0,190.0,38,11,27
+biology lab guide,82.0,210.0,35,10,25
+engineering drawing book,125.0,320.0,16,4,12
+mechanical workshop guide,135.0,340.0,15,5,10
+civil engineering basics,145.0,370.0,14,4,10
+electrical circuits handbook,155.0,400.0,12,3,9
+electronics project guide,165.0,430.0,10,2,8
+robotics introduction,180.0,480.0,9,2,7
+internet of things notes,175.0,450.0,11,3,8
+blockchain basics,200.0,520.0,8,2,6
+data analytics handbook,185.0,490.0,10,3,7
+big data concepts,195.0,510.0,9,2,7
+deep learning guide,220.0,620.0,7,1,6
+nlp fundamentals,210.0,590.0,8,2,6
+computer vision notes,205.0,570.0,8,2,6
+project management book,140.0,350.0,15,4,11
+human resource guide,120.0,300.0,20,6,14
+marketing management notes,130.0,330.0,18,5,13
+entrepreneurship handbook,150.0,390.0,16,5,11
+startup business guide,170.0,440.0,12,3,9
+economics fundamentals,100.0,260.0,25,8,17
+international business notes,145.0,360.0,15,4,11
+retail management guide,125.0,320.0,18,6,12
+supply chain handbook,155.0,410.0,12,3,9
+tourism management book,135.0,350.0,14,4,10
+hotel management notes,128.0,330.0,16,5,11
+event management guide,132.0,340.0,15,4,11
+travel agency handbook,118.0,300.0,18,6,12
+spoken english guide,55.0,140.0,50,18,32
+general knowledge book,45.0,120.0,60,20,40
+reasoning aptitude notes,65.0,170.0,45,14,31
+ssc preparation guide,85.0,220.0,35,11,24
+bank exam handbook,90.0,240.0,32,10,22
+railway exam notes,88.0,230.0,30,9,21
+upsc foundation guide,180.0,480.0,12,3,9
+neet preparation notes,200.0,520.0,10,2,8
+jee advanced guide,210.0,550.0,9,2,7
+gate preparation handbook,175.0,460.0,11,3,8
+cat aptitude guide,160.0,430.0,12,4,8
+mathematics formula book,60.0,150.0,50,16,34
+physics formula handbook,62.0,160.0,45,14,31
+chemistry shortcut notes,58.0,145.0,48,15,33
+biology objective guide,65.0,170.0,42,12,30
+history handbook,70.0,180.0,40,11,29
+geography atlas guide,72.0,190.0,38,10,28
+political science notes,68.0,175.0,36,9,27
+sociology basics,74.0,195.0,34,8,26
+psychology fundamentals,78.0,205.0,30,7,23
+philosophy introduction,80.0,210.0,28,6,22
+environmental studies guide,82.0,220.0,26,6,20
+discrete mathematics book,110.0,290.0,20,5,15
+compiler design notes,145.0,370.0,14,4,10
+theory of computation,150.0,390.0,12,3,9
+mobile computing guide,138.0,350.0,15,4,11
+wireless communication notes,142.0,360.0,14,4,10
+embedded systems handbook,160.0,420.0,10,2,8
+quantum computing basics,230.0,650.0,6,1,5
+game development guide,175.0,450.0,12,3,9
+unity engine notes,165.0,430.0,13,4,9
+unreal engine basics,170.0,440.0,11,3,8
+software project report,95.0,250.0,25,8,17
+internship training guide,85.0,220.0,30,10,20
+resume building handbook,60.0,150.0,40,12,28
+interview preparation notes,75.0,190.0,35,11,24
+group discussion guide,55.0,140.0,38,10,28
+career development handbook,90.0,240.0,28,8,20
+personality development guide,80.0,210.0,30,9,21
+leadership management notes,120.0,310.0,18,5,13
+time management handbook,70.0,180.0,32,10,22
+communication skills guide,65.0,170.0,34,11,23
+bca dsa book,657.0,899.0,78,6,72

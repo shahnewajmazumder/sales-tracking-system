@@ -1,0 +1,12 @@
+
+===== Financial Report =====
+
+Total Products : 125
+Total Stock : 3202
+Total Sold : 873
+Remaining Stock : 2329
+Total Sales : 223294.00
+Total Profit : 135211.00
+Most Sold Product : c programming notes
+
+=================================
